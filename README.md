@@ -6,7 +6,7 @@ Bộ công cụ Python hỗ trợ tự động hóa và xử lý ảnh cơ bản
 
 ```bash
 pip install pyautogui qrcode[pil]
-
+```
 ## Tính năng & Hướng dẫn
 
 ### 1. Zalo Image Downloader (Auto-click)
