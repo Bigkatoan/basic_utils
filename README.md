@@ -15,12 +15,12 @@ Tool tự động click để tải ảnh hàng loạt.
 * **Bước 1:** Chạy file `get_pos.py` để lấy tọa độ nút bấm (Download, Next...).
     ```bash
     python zalo-image-downloader/get_pos.py
-    * **Bước 2:** Nhập tọa độ vừa lấy vào file `config.py`.
+* **Bước 2:** Nhập tọa độ vừa lấy vào file `config.py`.
 * **Bước 3:** Chạy tool.
     ```bash
     python zalo-image-downloader/main.py
+    ```
         > **An toàn:** Di chuột nhanh về góc trái trên màn hình `(0,0)` để dừng khẩn cấp.
-
 ### 2. QR Code Generator
 Tạo mã QR Code từ đường dẫn website.
 
